@@ -1,0 +1,23 @@
+{
+  "name": "fittrack-pro-fitness-app",
+  "version": "1.0.0",
+  "description": "FitTrack Pro - A premium fitness tracking application with Vercel Speed Insights integration",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo \"Static HTML site - no build required\"",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "fitness",
+    "health",
+    "tracking",
+    "vercel",
+    "speed-insights"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
