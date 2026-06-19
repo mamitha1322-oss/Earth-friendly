@@ -1,0 +1,16 @@
+{
+  "name": "fittrack-pro",
+  "version": "1.0.0",
+  "description": "FitTrack Pro - Premium Fitness Tracking Application",
+  "scripts": {
+    "dev": "npx http-server . -p 3000",
+    "build": "echo 'No build required for static HTML'",
+    "start": "npx http-server . -p 3000"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
